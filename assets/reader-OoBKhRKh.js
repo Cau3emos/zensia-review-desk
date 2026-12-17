@@ -1,4 +1,4 @@
-import{A as e,D as t,E as n,O as r,T as i,_ as a,a as o,b as s,c,d as l,f as u,g as d,h as f,i as p,l as m,m as h,n as g,o as _,p as v,r as y,t as b,u as x,v as S,w as ee,y as C}from"./index-Dy7YxEvZ.js";import{a as w,c as T,i as E,l as D,n as O,t as k}from"./annotations-DUvmrGl1.js";function A({bookTitle:e,hasProgress:n,maskedUserEmail:r}){let i=t(e);return`
+import{A as e,D as t,E as n,O as r,T as i,_ as a,a as o,b as s,c,d as l,f as u,g as d,h as f,i as p,l as m,m as h,n as g,o as _,p as v,r as y,t as b,u as x,v as S,w as ee,y as C}from"./index-Cp1lPSF9.js";import{a as w,c as T,i as E,l as D,n as O,t as k}from"./annotations-CXH5wR80.js";function A({bookTitle:e,hasProgress:n,maskedUserEmail:r}){let i=t(e);return`
     <div class="reader">
       <header class="r-bar">
         <div class="r-bar__inner">
