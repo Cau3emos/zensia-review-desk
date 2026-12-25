@@ -1,0 +1,20 @@
+{
+  "name": "ZENSIA · 书房",
+  "short_name": "ZENSIA",
+  "description": "ZENSIA 作品阅读与批注",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2efe9",
+  "theme_color": "#f2efe9",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
