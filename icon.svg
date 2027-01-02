@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
-  <rect width="192" height="192" rx="38" fill="#a63223"/>
-  <rect x="16" y="16" width="160" height="160" rx="26" fill="none" stroke="#fffaf5" stroke-opacity="0.58" stroke-width="5"/>
-  <text x="96" y="128" text-anchor="middle" fill="#fffaf5" font-family="'Source Han Serif SC','Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="98" font-weight="700">文</text>
+  <rect width="192" height="192" rx="28" fill="#9e3022"/>
+  <rect x="16" y="16" width="160" height="160" rx="18" fill="none" stroke="#faf7f2" stroke-opacity="0.48" stroke-width="4"/>
+  <text x="96" y="128" text-anchor="middle" fill="#faf7f2" font-family="'Noto Serif SC','Source Han Serif SC','Noto Serif CJK SC','Songti SC','STSong',serif" font-size="96" font-weight="600">文</text>
 </svg>
